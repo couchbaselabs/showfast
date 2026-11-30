@@ -459,6 +459,56 @@
                 }
             ]
         },
+        "alertscloud": {
+            "title": "Alerts",
+            "categories": [
+                {
+                    "id": "read",
+                    "title": "Read Latency",
+                    "subCategories": [
+                        "AWS",
+                        "GCP",
+                        "AZURE"
+                    ]
+                },
+                {
+                    "id": "availability",
+                    "title": "Availability",
+                    "subCategories": [
+                        "AWS",
+                        "GCP",
+                        "AZURE"
+                    ]
+                },
+                {
+                    "id": "save",
+                    "title": "Save & Propagation",
+                    "subCategories": [
+                        "AWS",
+                        "GCP",
+                        "AZURE"
+                    ]
+                },
+                {
+                    "id": "concurrency",
+                    "title": "Concurrent Edits",
+                    "subCategories": [
+                        "AWS",
+                        "GCP",
+                        "AZURE"
+                    ]
+                },
+                {
+                    "id": "fire",
+                    "title": "Threshold Fire",
+                    "subCategories": [
+                        "AWS",
+                        "GCP",
+                        "AZURE"
+                    ]
+                }
+            ]
+        },
         "aiservices": {
             "title": "AI Services",
             "categories": [
